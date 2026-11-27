@@ -1,0 +1,13 @@
+transformers>=4.46.0
+peft>=0.13.0
+accelerate>=1.1.0
+datasets>=3.1.0
+pandas>=2.2.0
+numpy>=1.26.0
+streamlit>=1.40.0
+matplotlib>=3.9.0
+scikit-learn>=1.5.0
+sentencepiece>=0.2.0
+safetensors>=0.4.5
+# Optional for QLoRA on supported CUDA/Linux/Windows setups:
+# bitsandbytes>=0.45.0
